@@ -1,0 +1,9 @@
+# zsh runtime/cache/history
+.zsh_history
+.zcompdump*
+*.zwc
+
+# secrets
+.env
+*.key
+*.pem
